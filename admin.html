@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Tela de Login -->
+    <div id="login" class="login">
+        <h2>Login Admin</h2>
+        <input type="text" id="usuario" placeholder="Usuário">
+        <input type="password" id="senha" placeholder="Senha">
+        <button onclick="fazerLogin()">Entrar</button>
+        <p id="erro" style="color: red; display: none;">Usuário ou senha incorretos!</p>
+    </div>
+    
+    <!-- Painel Admin -->
+    <div id="painel" style="display: none;">
+        <h1>Painel Admin</h1>
+        <button onclick="sair()">Sair</button>
+        
+        <h2>Editar Sobre Mim</h2>
+        <textarea id="editSobre" rows="3" cols="50"></textarea>
+        <button onclick="salvarSobre()">Salvar</button>
+        
+        <h2>Editar Contatos</h2>
+        <p>Email: <input type="text" id="editEmail"></p>
+        <p>Telefone: <input type="text" id="editTelefone"></p>
+        <p>LinkedIn: <input type="text" id="editLinkedin"></p>
+        <button onclick="salvarContatos()">Salvar Contatos</button>
+        
+        <h2>Adicionar Habilidade</h2>
+        <input type="text" id="novaHabilidade" placeholder="Nova habilidade">
+        <button onclick="adicionarHabilidade()">Adicionar</button>
+        
+        <h2>Adicionar Experiencia</h2>
+        <input type="text" id="tituloExp" placeholder="Título da experiência">
+        <textarea id="descExp" rows="2" cols="50" placeholder="Descrição"></textarea>
+        <button onclick="adicionarExperiencia()">Adicionar</button>
+        
+        <h2>Adicionar Projeto</h2>
+        <input type="text" id="tituloProj" placeholder="Título do projeto">
+        <textarea id="descProj" rows="2" cols="50" placeholder="Descrição"></textarea>
+        <button onclick="adicionarProjeto()">Adicionar</button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+

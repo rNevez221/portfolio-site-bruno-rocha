@@ -1,0 +1,104 @@
+/* Estilos básicos */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f5f5f5;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+}
+
+h2 {
+    color: #666;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+h3 {
+    color: #777;
+}
+
+p {
+    line-height: 1.5;
+}
+
+ul {
+    list-style-type: square;
+}
+
+/* Estilos para a página de login */
+.login {
+    max-width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.login input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+}
+
+.login button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007cba;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.login button:hover {
+    background-color: #005a87;
+}
+
+/* Estilos para o painel admin */
+#painel {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ddd;
+}
+
+#painel input, #painel textarea {
+    padding: 8px;
+    margin: 5px;
+    border: 1px solid #ccc;
+}
+
+#painel button {
+    padding: 8px 15px;
+    background-color: #007cba;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin: 5px;
+}
+
+#painel button:hover {
+    background-color: #005a87;
+}
+
+/* Responsivo básico */
+@media (max-width: 600px) {
+    body {
+        margin: 10px;
+    }
+    
+    .login {
+        margin: 50px auto;
+    }
+    
+    #painel {
+        margin: 10px;
+        padding: 15px;
+    }
+}
+
